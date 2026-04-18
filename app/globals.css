@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+html.light {
+  --bg: #eef2f7;
+  --sidebar: rgba(255, 255, 255, 0.82);
+  --topbar: rgba(255, 255, 255, 0.78);
+  --panel: rgba(255, 255, 255, 0.7);
+  --editor-bg: #f8fafc;
+  --border: rgba(148, 163, 184, 0.25);
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --danger: #ef4444;
+  --shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+  --glass: blur(16px);
+}
+
+html.dark {
+  --bg: #0a0f1a;
+  --sidebar: rgba(15, 23, 42, 0.82);
+  --topbar: rgba(17, 24, 39, 0.78);
+  --panel: rgba(30, 41, 59, 0.72);
+  --editor-bg: #0b1220;
+  --border: rgba(148, 163, 184, 0.12);
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --danger: #ef4444;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  --glass: blur(16px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(249, 115, 22, 0.08), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.06), transparent 30%),
+    var(--bg);
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  overflow: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(249, 115, 22, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(249, 115, 22, 0.55);
+}
